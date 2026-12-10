@@ -7,7 +7,7 @@ Before tech, I worked my way up in restaurants:
 
 - **Bonefish Grill:** Host → Server → FOH Manager → Culinary Manager
 - **Shake Shack:** Assistant General Manager → General Manager, which I still run while studying full time.
-  Ranked #1 company-wide for Accuracy Score, and the #5 store company-wide in 2025.
+  Ranked #1 company-wide for Accuracy Score, the #5 store company-wide in 2025, and still top 10 in 2026.
 
 Running a restaurant taught me to lead a team under pressure and to fix the system, not just the symptom.
 Now I build AI systems that act in the real world: agents, speech, and how to make them trustworthy.
